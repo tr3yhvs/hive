@@ -4,7 +4,8 @@ Implementation guideline for integrating the Hive credential store with the Aden
 
 ## Overview
 
-The Aden server handles OAuth2 authorization code flows (user login, consent, token generation). The local credential store acts as a **driver** that:
+The Aden server handles OAuth2 authorization code flows (user login, consent, token generation). The local credential store acts as a **driver** that:<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/488e1e86-5cc2-439b-a12c-ccb8d04f42fb" />
+
 
 1. Fetches tokens from the Aden server on demand
 2. Caches tokens locally for performance and offline resilience
@@ -73,7 +74,7 @@ Response 200 OK:
   "integration_type": "hubspot",
   "access_token": "CJTFwvnuLxIFAgEY...",
   "token_type": "Bearer",
-  "expires_at": "2026-01-28T15:30:00Z",
+  "expires_at": "2026-06-28T15:30:00Z",
   "scopes": ["crm.objects.contacts.read", "crm.objects.contacts.write"],
   "metadata": {
     "portal_id": "12345678",
@@ -110,7 +111,7 @@ Response 200 OK:
   "integration_type": "hubspot",
   "access_token": "NEW_ACCESS_TOKEN...",
   "token_type": "Bearer",
-  "expires_at": "2026-01-28T16:30:00Z",
+  "expires_at": "2026-06-28T16:30:00Z",
   "scopes": ["crm.objects.contacts.read", "crm.objects.contacts.write"],
   "metadata": {}
 }
@@ -148,7 +149,7 @@ Response 200 OK:
       "integration_id": "hubspot",
       "integration_type": "hubspot",
       "status": "active",
-      "expires_at": "2026-01-28T15:30:00Z"
+      "expires_at": "2026-06-28T15:30:00Z"
     },
     {
       "integration_id": "github",
@@ -180,7 +181,7 @@ Headers:
 Response 200 OK:
 {
   "valid": true,
-  "expires_at": "2026-01-28T15:30:00Z",
+  "expires_at": "2026-06-28T15:30:00Z",
   "expires_in_seconds": 3600
 }
 
@@ -215,7 +216,7 @@ Request:
 {
   "operation": "api_call",
   "status": "success",
-  "timestamp": "2026-01-28T14:00:00Z",
+  "timestamp": "2026-06-28T14:00:00Z",
   "metadata": {
     "endpoint": "/crm/v3/objects/contacts",
     "method": "GET",
@@ -238,7 +239,7 @@ Response 200 OK:
 {
   "status": "healthy",
   "version": "1.2.3",
-  "timestamp": "2026-01-28T14:00:00Z"
+  "timestamp": "2026-06-28T14:00:00Z"
 }
 ```
 
